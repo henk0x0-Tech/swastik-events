@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Swastik Events Gallery — Explore our stunning portfolio of weddings, corporate events, birthdays, and social celebrations.">
+    <title>Event Gallery — Swastik Events</title>
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎉</text></svg>">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-logo">Swastik<span>Events</span></a>
+            <div class="nav-links" id="nav-links">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="gallery.html" class="active">Gallery</a>
+                <a href="booking.html">Book Now</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">🌙</button>
+                <a href="booking.html" class="btn btn-primary btn-sm">Book Event</a>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== PAGE HEADER ===== -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Event Gallery</h1>
+            <p>A visual journey through our most breathtaking events and celebrations</p>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> / <span>Gallery</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== GALLERY ===== -->
+    <section class="section" id="gallery-section">
+        <div class="container">
+            <div class="gallery-filters scroll-animate">
+                <button class="filter-btn active" data-filter="all">All Events</button>
+                <button class="filter-btn" data-filter="prewedding">Pre Wedding</button>
+                <button class="filter-btn" data-filter="purohithalu">Purohithalu</button>
+                <button class="filter-btn" data-filter="decoration">Decoration</button>
+                <button class="filter-btn" data-filter="catering">Catering</button>
+                <button class="filter-btn" data-filter="photovideo">Photo & Video</button>
+                <button class="filter-btn" data-filter="vadhyalu">Vadhyalu</button>
+                <button class="filter-btn" data-filter="makeup">Makeup</button>
+                <button class="filter-btn" data-filter="birthday">Birthday</button>
+            </div>
+
+            <div class="gallery-grid">
+                <!-- Pre Wedding -->
+                <div class="gallery-item scroll-animate" data-category="prewedding">
+                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=500&h=375&fit=crop"
+                        alt="Pre wedding photoshoot" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Pre Wedding Shoot</h4>
+                        <p>Pre Wedding • Bengaluru</p>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-animate" data-category="prewedding">
+                    <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=500&h=375&fit=crop"
+                        alt="Pre wedding couple shoot" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Romantic Pre Wedding</h4>
+                        <p>Pre Wedding • Outdoor</p>
+                    </div>
+                </div>
+
+                <!-- Purohithalu -->
+                <div class="gallery-item scroll-animate" data-category="purohithalu">
+                    <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?w=500&h=375&fit=crop"
+                        alt="Traditional puja ceremony" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Traditional Pooja</h4>
+                        <p>Purohithalu • Bengaluru</p>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-animate" data-category="purohithalu">
+                    <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=500&h=375&fit=crop"
+                        alt="Wedding ceremony rituals" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Wedding Rituals</h4>
+                        <p>Purohithalu • Traditional</p>
+                    </div>
+                </div>
+
+                <!-- Decoration -->
+                <div class="gallery-item scroll-animate" data-category="decoration">
+                    <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=500&h=375&fit=crop"
+                        alt="Luxury event decoration" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Crystal Chandelier Setup</h4>
+                        <p>Decoration • Premium</p>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-animate" data-category="decoration">
+                    <img src="https://images.unsplash.com/photo-1510076857177-7470076d4098?w=500&h=375&fit=crop"
+                        alt="Floral stage decoration" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Floral Stage Décor</h4>
+                        <p>Decoration • Bengaluru</p>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-animate" data-category="decoration">
+                    <img src="https://images.unsplash.com/photo-1478146059778-26028b07395a?w=500&h=375&fit=crop"
+                        alt="Elegant table decoration" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Elegant Table Setting</h4>
+                        <p>Decoration • Reception</p>
+                    </div>
+                </div>
+
+                <!-- Catering -->
+                <div class="gallery-item scroll-animate" data-category="catering">
+                    <img src="https://images.unsplash.com/photo-1555244162-803834f70033?w=500&h=375&fit=crop"
+                        alt="Catering food spread" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Grand Food Spread</h4>
+                        <p>Catering • Bengaluru</p>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-animate" data-category="catering">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=500&h=375&fit=crop"
+                        alt="Event catering service" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Premium Catering</h4>
+                        <p>Catering • Multi-cuisine</p>
+                    </div>
+                </div>
+
+                <!-- Photo & Video -->
+                <div class="gallery-item scroll-animate" data-category="photovideo">
+                    <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=500&h=375&fit=crop"
+                        alt="Event photography" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Event Photography</h4>
+                        <p>Photo & Video • Coverage</p>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-animate" data-category="photovideo">
+                    <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=500&h=375&fit=crop"
+                        alt="Professional videography" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Professional Videography</h4>
+                        <p>Photo & Video • Cinematic</p>
+                    </div>
+                </div>
+
+                <!-- Vadhyalu -->
+                <div class="gallery-item scroll-animate" data-category="vadhyalu">
+                    <img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=500&h=375&fit=crop"
+                        alt="Traditional musicians" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Traditional Band</h4>
+                        <p>Vadhyalu • Live Music</p>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-animate" data-category="vadhyalu">
+                    <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=500&h=375&fit=crop"
+                        alt="Wedding band performance" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Wedding Band</h4>
+                        <p>Vadhyalu • Bengaluru</p>
+                    </div>
+                </div>
+
+                <!-- Makeup -->
+                <div class="gallery-item scroll-animate" data-category="makeup">
+                    <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=500&h=375&fit=crop"
+                        alt="Bridal makeup" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Bridal Makeup</h4>
+                        <p>Makeup • Professional</p>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-animate" data-category="makeup">
+                    <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=500&h=375&fit=crop"
+                        alt="Event makeup artist" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Event Makeup</h4>
+                        <p>Makeup • Bengaluru</p>
+                    </div>
+                </div>
+
+                <!-- Birthday -->
+                <div class="gallery-item scroll-animate" data-category="birthday">
+                    <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=500&h=375&fit=crop"
+                        alt="Birthday party celebration" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Kids Birthday Bash</h4>
+                        <p>Birthday • Themed Party</p>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-animate" data-category="birthday">
+                    <img src="https://images.unsplash.com/photo-1464349153735-7db50ed83c84?w=500&h=375&fit=crop"
+                        alt="Birthday balloon decoration" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Balloon Fantasy</h4>
+                        <p>Birthday • Decoration</p>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-animate" data-category="birthday">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=500&h=375&fit=crop"
+                        alt="Milestone birthday" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Grand Birthday Celebration</h4>
+                        <p>Birthday • Bengaluru</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="cta-section">
+        <div class="container scroll-animate">
+            <h2 class="cta-title">Want an Event Like These?</h2>
+            <p class="cta-text">Let us create a stunning celebration that you and your guests will remember forever.</p>
+            <div class="cta-buttons">
+                <a href="booking.html" class="btn btn-accent btn-lg"><i class="fas fa-calendar-check"></i> Book Your
+                    Event</a>
+                <a href="contact.html" class="btn btn-white"><i class="fas fa-phone"></i> Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">Swastik Events</div>
+                    <p>Creating unforgettable moments since 2023. Premium event planning in Bengaluru.</p>
+                    <div class="social-links" style="margin-top:24px;">
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-title">Quick Links</h4>
+                    <div class="footer-links">
+                        <a href="index.html">Home</a>
+                        <a href="services.html">Services</a>
+                        <a href="gallery.html">Gallery</a>
+                        <a href="booking.html">Book Now</a>
+                        <a href="about.html">About Us</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-title">Services</h4>
+                    <div class="footer-links"><a href="services.html">Pre Wedding</a><a
+                            href="services.html">Purohithalu</a><a href="services.html">Decoration</a><a
+                            href="services.html">Catering</a><a href="services.html">Photo & Video</a><a
+                            href="services.html">Vadhyalu</a><a href="services.html">Makeup</a><a
+                            href="services.html">Birthday Celebration</a></div>
+                </div>
+                <div>
+                    <h4 class="footer-title">Contact Info</h4>
+                    <div class="footer-links">
+                        <a href="tel:+918971976314"><i class="fas fa-phone" style="margin-right:8px;"></i> +91 89719
+                            76314</a>
+                        <a href="mailto:swastik111@gmail.com"><i class="fas fa-envelope" style="margin-right:8px;"></i>
+                            swastik111@gmail.com</a>
+                        <a href="contact.html"><i class="fas fa-map-marker-alt" style="margin-right:8px;"></i>
+                            Electronic City, Bengaluru</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Swastik Events. All Rights Reserved.</p>
+                <p>Designed with ❤️ for extraordinary celebrations</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/918971976314" class="whatsapp-btn" target="_blank" aria-label="Chat on WhatsApp"><i
+            class="fab fa-whatsapp"></i></a>
+    <button class="scroll-top" id="scroll-top-btn" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

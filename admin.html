@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard — Swastik Events</title>
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎉</text></svg>">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-logo">Swastik<span>Events</span></a>
+            <div class="nav-links" id="nav-links">
+                <a href="index.html">Home</a><a href="services.html">Services</a><a href="gallery.html">Gallery</a>
+                <a href="booking.html">Book Now</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">🌙</button>
+                <button class="menu-toggle" id="menu-toggle"
+                    aria-label="Toggle menu"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="admin-layout">
+        <!-- Sidebar -->
+        <aside class="admin-sidebar">
+            <h3 style="font-family:var(--font-heading); font-size:1.1rem; margin-bottom:24px; color:var(--primary);">⚡
+                Admin Panel</h3>
+            <a href="#" class="active"><i class="fas fa-chart-line"></i> Dashboard</a>
+            <a href="#"><i class="fas fa-calendar-check"></i> Bookings</a>
+            <a href="#"><i class="fas fa-users"></i> Clients</a>
+            <a href="#"><i class="fas fa-images"></i> Gallery</a>
+            <a href="#"><i class="fas fa-star"></i> Reviews</a>
+            <a href="#"><i class="fas fa-chart-bar"></i> Analytics</a>
+            <a href="#"><i class="fas fa-cog"></i> Settings</a>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="admin-main">
+            <h2 style="font-family:var(--font-heading); font-size:1.8rem; margin-bottom:8px;">Dashboard Overview</h2>
+            <p style="color:var(--text-muted); margin-bottom:30px;">Welcome back! Here's a snapshot of your business.
+            </p>
+
+            <!-- Stats -->
+            <div class="admin-stats">
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-calendar-check" style="color:var(--primary)"></i></div>
+                    <div class="stat-number" data-count="48">0</div>
+                    <div class="stat-label">Active Bookings</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-indian-rupee-sign" style="color:#22C55E"></i></div>
+                    <div class="stat-number" data-count="24" data-suffix="L">0</div>
+                    <div class="stat-label">Revenue This Month</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-users" style="color:var(--accent)"></i></div>
+                    <div class="stat-number" data-count="156">0</div>
+                    <div class="stat-label">Total Clients</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-star" style="color:#F472B6"></i></div>
+                    <div class="stat-number" data-count="4" data-suffix=".9">0</div>
+                    <div class="stat-label">Avg Rating</div>
+                </div>
+            </div>
+
+            <!-- Recent Bookings Table -->
+            <h3 style="font-family:var(--font-heading); font-size:1.3rem; margin-bottom:16px;">Recent Bookings</h3>
+            <table class="admin-table">
+                <thead>
+                    <tr>
+                        <th>Client</th>
+                        <th>Event Type</th>
+                        <th>Date</th>
+                        <th>Location</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Priya Sharma</strong></td>
+                        <td>Wedding</td>
+                        <td>Mar 15, 2026</td>
+                        <td>Mumbai</td>
+                        <td><span class="status-badge confirmed">Confirmed</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>TechCorp India</strong></td>
+                        <td>Corporate</td>
+                        <td>Mar 22, 2026</td>
+                        <td>Bangalore</td>
+                        <td><span class="status-badge confirmed">Confirmed</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Rahul Mehta</strong></td>
+                        <td>Birthday</td>
+                        <td>Apr 02, 2026</td>
+                        <td>Delhi</td>
+                        <td><span class="status-badge pending">Pending</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Sneha & Anil</strong></td>
+                        <td>Engagement</td>
+                        <td>Apr 10, 2026</td>
+                        <td>Pune</td>
+                        <td><span class="status-badge pending">Pending</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>GlobalFin Ltd</strong></td>
+                        <td>Conference</td>
+                        <td>Apr 18, 2026</td>
+                        <td>Hyderabad</td>
+                        <td><span class="status-badge confirmed">Confirmed</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Neha Gupta</strong></td>
+                        <td>Reception</td>
+                        <td>May 05, 2026</td>
+                        <td>Jaipur</td>
+                        <td><span class="status-badge cancelled">Cancelled</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </main>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
